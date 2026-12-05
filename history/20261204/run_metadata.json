@@ -1,0 +1,67 @@
+{
+  "as_of": "2026-12-04",
+  "week_key": "2026-W49",
+  "universe_limit": null,
+  "generated_at": "2026-12-05T05:39:14.565436+00:00",
+  "pipeline_version": "0.1.0",
+  "provider": "composite",
+  "data_source_setting": "auto",
+  "hurdle_rate": 0.12,
+  "degraded_sources": [],
+  "fresh_price_coverage": 1.0,
+  "stale_tickers": 0,
+  "funnel": {
+    "step1_universe": 514,
+    "step2_hard_filters": 301,
+    "step3_standardize": 301,
+    "step4_specialist_models": 59,
+    "step4_normalized_model": 293,
+    "step5_quality_risk": 291,
+    "step6_scenario_valuation": 269,
+    "step7_risk_adjusted_ranking": 328,
+    "step8_reports": 328
+  },
+  "index_membership": [
+    "sp500",
+    "nasdaq100"
+  ],
+  "universe_definition": {
+    "source": "fmp:constituent",
+    "snapshot_date": "2026-12-04",
+    "requested": [
+      "sp500",
+      "nasdaq100"
+    ],
+    "per_index_counts": {
+      "sp500": 503,
+      "nasdaq100": 101
+    },
+    "union_count": 518,
+    "matched_count": 514,
+    "unmatched_count": 4,
+    "unmatched_symbols": [
+      "CBOE",
+      "FOXA",
+      "GOOG",
+      "NWSA"
+    ]
+  },
+  "universe_fingerprint": "79ff19e592a8c461",
+  "universe_ticker_hash": "709d70096a25cff9",
+  "config_fingerprint": "52313c1272eb8933",
+  "source_sha": "a0b6724d83235551c404d7e5af46832958b14e15",
+  "time_consistency": {
+    "price_as_of": "2026-12-04",
+    "material_event_checked_at": "2026-12-04",
+    "estimate_as_of": "2026-12-04",
+    "filing_age_days_median": 35,
+    "filing_age_days_max": 302,
+    "ttm_anchor_coverage": 0.9556313993174061
+  },
+  "tag": "",
+  "ref": "refs/heads/main",
+  "run_id": "47483572572",
+  "run_number": "43",
+  "run_attempt": "1",
+  "run_url": "https://github.com/chyizhiyu/Weekly_US_Stock/actions/runs/47483572572"
+}

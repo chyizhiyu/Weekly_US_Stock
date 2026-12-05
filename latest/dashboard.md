@@ -1,4 +1,4 @@
-# Weekly US Stock Screen — 2026-11-27
+# Weekly US Stock Screen — 2026-12-04
 
 Research output only. No trading instructions are generated. Screening
 scores only narrow the pool; final ordering comes from scenario
@@ -9,7 +9,7 @@ are scenario-weighted figures, to be read as stress labels.
 
 ## Data Freshness
 
-- Expected market data date: **2026-11-27**
+- Expected market data date: **2026-12-04**
 - Fresh price coverage: **100.0%** (0 stale tickers)
 
 ## Funnel
@@ -17,15 +17,15 @@ are scenario-weighted figures, to be read as stress labels.
 | Step | Input | Output | Top rejections |
 |---|---|---|---|
 | step1_universe | 0 | 514 | - |
-| step2_hard_filters | 514 | 298 | adr_excluded: 32, persistent_negative_fcf: 23, interest_coverage: 18 |
-| step3_standardize | 298 | 298 | - |
-| step4_specialist_models | 94 | 59 | asset_management_model_not_supported: 17, financial_sector_model_not_supported: 8, consumer_finance_model_not_supported: 7 |
-| step4_normalized_model | 298 | 291 | no_normalized_earnings: 7 |
-| step5_quality_risk | 291 | 288 | - |
-| step6_scenario_valuation | 288 | 266 | insufficient_post_valuation_model_confidence: 16, roic_not_meaningful:meaningless_capital: 4, invalid_valuation_output: 1 |
-| step7_risk_adjusted_ranking | 325 | 325 | - |
+| step2_hard_filters | 514 | 301 | adr_excluded: 32, persistent_negative_fcf: 22, interest_coverage: 18 |
+| step3_standardize | 301 | 301 | - |
+| step4_specialist_models | 95 | 59 | asset_management_model_not_supported: 17, consumer_finance_model_not_supported: 8, financial_sector_model_not_supported: 8 |
+| step4_normalized_model | 301 | 293 | no_normalized_earnings: 8 |
+| step5_quality_risk | 293 | 291 | - |
+| step6_scenario_valuation | 291 | 269 | insufficient_post_valuation_model_confidence: 16, roic_not_meaningful:meaningless_capital: 4, invalid_valuation_output: 1 |
+| step7_risk_adjusted_ranking | 328 | 328 | - |
 
-## Eligible Candidates (8)
+## Eligible Candidates (9)
 
 The only names presented as actionable research — finite valuation, robust_return > 0, median IRR > hurdle.
 
@@ -33,144 +33,145 @@ The only names presented as actionable research — finite valuation, robust_ret
 
 | # | Ticker | Robust | Med IRR | P10 | P90 | Worst Hurdle Gap | W(perm loss) | Quality | Evidence |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | FOX | 14.8% | 30.9% | 14.6% | 39.6% | 0.0% | 0% | 0.94 | 0.78 |
-| 2 | VICI | 9.1% | 30.9% | 14.6% | 30.9% | 0.0% | 0% | 0.52 | 0.48 |
-| 3 | ARE | 8.4% | 29.4% | 20.4% | 29.4% | 0.0% | 0% | 0.70 | 0.48 |
-| 4 | CPT | 4.9% | 24.2% | 11.0% | 24.2% | 1.0% | 0% | 0.57 | 0.48 |
-| 5 | CF | 4.7% | 33.5% | 7.4% | 50.4% | 4.6% | 0% | 0.89 | 0.43 |
-| 6 | UHS | 3.6% | 23.6% | 6.7% | 33.3% | 5.3% | 0% | 0.76 | 0.77 |
-| 7 | BXP | 2.8% | 20.3% | 10.8% | 20.3% | 1.2% | 0% | 0.66 | 0.48 |
-| 8 | HUM | 0.1% | 17.6% | 8.6% | 24.9% | 3.4% | 0% | 0.87 | 0.63 |
+| 1 | FOX | 14.0% | 29.9% | 13.6% | 38.6% | 0.0% | 0% | 0.94 | 0.78 |
+| 2 | ARE | 9.3% | 31.4% | 22.3% | 31.4% | 0.0% | 0% | 0.70 | 0.48 |
+| 3 | VICI | 8.9% | 30.6% | 14.7% | 30.6% | 0.0% | 0% | 0.52 | 0.48 |
+| 4 | UHS | 7.7% | 26.2% | 8.9% | 36.0% | 3.1% | 0% | 0.76 | 0.77 |
+| 5 | CF | 4.1% | 33.0% | 7.0% | 49.7% | 5.0% | 0% | 0.89 | 0.43 |
+| 6 | CPT | 4.1% | 23.5% | 10.6% | 23.5% | 1.4% | 0% | 0.58 | 0.48 |
+| 7 | BXP | 3.5% | 20.8% | 11.3% | 20.8% | 0.7% | 0% | 0.66 | 0.48 |
+| 8 | HPQ | 3.1% | 22.0% | 7.1% | 31.1% | 4.9% | 0% | 0.96 | 0.80 |
+| 9 | CMCSA | 1.5% | 18.5% | 9.8% | 22.5% | 2.2% | 0% | 0.73 | 0.57 |
 
 ## Full Robust Ranking (audit — includes ineligible names)
 
 | # | Ticker | Robust | Med IRR | P10 | P90 | Worst Hurdle Gap | W(perm loss) | Quality | Evidence |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | FOX | 14.8% | 30.9% | 14.6% | 39.6% | 0.0% | 0% | 0.94 | 0.78 |
-| 2 | VICI | 9.1% | 30.9% | 14.6% | 30.9% | 0.0% | 0% | 0.52 | 0.48 |
-| 3 | ARE | 8.4% | 29.4% | 20.4% | 29.4% | 0.0% | 0% | 0.70 | 0.48 |
-| 4 | CPT | 4.9% | 24.2% | 11.0% | 24.2% | 1.0% | 0% | 0.57 | 0.48 |
-| 5 | CF | 4.7% | 33.5% | 7.4% | 50.4% | 4.6% | 0% | 0.89 | 0.43 |
-| 6 | UHS | 3.6% | 23.6% | 6.7% | 33.3% | 5.3% | 0% | 0.76 | 0.77 |
-| 7 | BXP | 2.8% | 20.3% | 10.8% | 20.3% | 1.2% | 0% | 0.66 | 0.48 |
-| 8 | HUM | 0.1% | 17.6% | 8.6% | 24.9% | 3.4% | 0% | 0.87 | 0.63 |
-| 9 | CMCSA | -1.9% | 16.3% | 7.6% | 20.6% | 4.4% | 0% | 0.73 | 0.57 |
-| 10 | ELV | -2.8% | 12.3% | 9.0% | 18.1% | 3.0% | 0% | 0.84 | 0.67 |
-| 11 | UDR | -3.3% | 19.2% | 5.3% | 19.2% | 6.7% | 0% | 0.54 | 0.48 |
-| 12 | VMRK | -3.6% | 17.1% | 5.9% | 21.5% | 6.1% | 0% | 0.60 | 0.48 |
-| 13 | APA | -4.7% | 24.8% | 2.3% | 44.9% | 9.7% | 0% | 0.76 | 0.39 |
-| 14 | ADBE | -5.2% | 14.7% | 4.7% | 20.8% | 7.3% | 0% | 0.98 | 0.79 |
-| 15 | EOG | -5.6% | 20.7% | 2.8% | 38.6% | 9.2% | 0% | 0.87 | 0.41 |
-| 16 | DECK | -6.2% | 15.0% | 3.8% | 22.1% | 8.2% | 0% | 0.96 | 0.67 |
-| 17 | INVH | -6.4% | 15.5% | 3.9% | 15.5% | 8.1% | 0% | 0.59 | 0.48 |
-| 18 | CTSH | -6.8% | 12.7% | 4.5% | 18.4% | 7.5% | 0% | 0.86 | 0.88 |
-| 19 | INTU | -6.9% | 14.7% | 2.8% | 21.4% | 9.2% | 0% | 0.97 | 0.83 |
-| 20 | OMC | -7.8% | 11.8% | 4.2% | 17.1% | 7.8% | 0% | 0.86 | 0.62 |
+| 1 | FOX | 14.0% | 29.9% | 13.6% | 38.6% | 0.0% | 0% | 0.94 | 0.78 |
+| 2 | ARE | 9.3% | 31.4% | 22.3% | 31.4% | 0.0% | 0% | 0.70 | 0.48 |
+| 3 | VICI | 8.9% | 30.6% | 14.7% | 30.6% | 0.0% | 0% | 0.52 | 0.48 |
+| 4 | UHS | 7.7% | 26.2% | 8.9% | 36.0% | 3.1% | 0% | 0.76 | 0.77 |
+| 5 | CF | 4.1% | 33.0% | 7.0% | 49.7% | 5.0% | 0% | 0.89 | 0.43 |
+| 6 | CPT | 4.1% | 23.5% | 10.6% | 23.5% | 1.4% | 0% | 0.58 | 0.48 |
+| 7 | BXP | 3.5% | 20.8% | 11.3% | 20.8% | 0.7% | 0% | 0.66 | 0.48 |
+| 8 | HPQ | 3.1% | 22.0% | 7.1% | 31.1% | 4.9% | 0% | 0.96 | 0.80 |
+| 9 | CMCSA | 1.5% | 18.5% | 9.8% | 22.5% | 2.2% | 0% | 0.73 | 0.57 |
+| 10 | ADBE | -2.1% | 16.5% | 6.3% | 22.6% | 5.7% | 0% | 0.98 | 0.79 |
+| 11 | HUM | -2.3% | 16.0% | 7.2% | 23.2% | 4.8% | 0% | 0.87 | 0.63 |
+| 12 | ELV | -2.7% | 12.4% | 9.1% | 18.2% | 2.9% | 0% | 0.84 | 0.67 |
+| 13 | DECK | -2.9% | 17.2% | 5.6% | 24.4% | 6.4% | 0% | 0.96 | 0.67 |
+| 14 | UDR | -4.4% | 18.2% | 4.6% | 18.2% | 7.4% | 0% | 0.54 | 0.48 |
+| 15 | APA | -4.5% | 24.9% | 2.5% | 44.9% | 9.5% | 0% | 0.76 | 0.39 |
+| 16 | VMRK | -4.6% | 16.3% | 5.3% | 20.6% | 6.7% | 0% | 0.61 | 0.48 |
+| 17 | EOG | -6.3% | 20.1% | 2.4% | 37.9% | 9.6% | 0% | 0.87 | 0.41 |
+| 18 | INVH | -6.9% | 15.0% | 3.7% | 15.0% | 8.3% | 0% | 0.59 | 0.48 |
+| 19 | INTU | -8.0% | 14.0% | 2.3% | 20.7% | 9.7% | 0% | 0.97 | 0.83 |
+| 20 | OMC | -8.4% | 11.2% | 3.6% | 16.5% | 8.4% | 0% | 0.86 | 0.62 |
 
 ## Upside Ranking — high-dispersion RESEARCH QUEUE (not actionable)
 
 | # | Ticker | E[IRR] | Median | P10 | P90 | W(IRR>hurdle) | Upside to base |
 |---|---|---|---|---|---|---|---|
-| 1 | CI | 32.1% | 35.5% | -8.0% | 65.1% | 75% | 216% |
-| 2 | CF | 31.2% | 33.5% | 7.4% | 50.4% | 75% | 159% |
-| 3 | FOX | 29.0% | 30.9% | 14.6% | 39.6% | 100% | 126% |
-| 4 | ARE | 27.2% | 29.4% | 20.4% | 29.4% | 100% | 263% |
-| 5 | VICI | 26.8% | 30.9% | 14.6% | 30.9% | 100% | 285% |
-| 6 | APA | 24.2% | 24.8% | 2.3% | 44.9% | 75% | 137% |
-| 7 | UHS | 21.8% | 23.6% | 6.7% | 33.3% | 75% | 66% |
-| 8 | CPT | 20.9% | 24.2% | 11.0% | 24.2% | 75% | 195% |
-| 9 | EOG | 20.7% | 20.7% | 2.8% | 38.6% | 75% | 80% |
-| 10 | BXP | 17.9% | 20.3% | 10.8% | 20.3% | 75% | 152% |
-| 11 | HUM | 17.2% | 17.6% | 8.6% | 24.9% | 75% | 52% |
-| 12 | UDR | 15.8% | 19.2% | 5.3% | 19.2% | 75% | 141% |
-| 13 | VMRK | 15.4% | 17.1% | 5.9% | 21.5% | 75% | 121% |
-| 14 | CMCSA | 15.2% | 16.3% | 7.6% | 20.6% | 75% | 45% |
-| 15 | DECK | 14.0% | 15.0% | 3.8% | 22.1% | 75% | 19% |
-| 16 | ADBE | 13.7% | 14.7% | 4.7% | 20.8% | 75% | 11% |
-| 17 | INTU | 13.4% | 14.7% | 2.8% | 21.4% | 75% | 22% |
-| 18 | KDP | 13.2% | 15.4% | -7.8% | 29.7% | 75% | 47% |
-| 19 | ELV | 12.9% | 12.3% | 9.0% | 18.1% | 75% | 26% |
-| 20 | INVH | 12.6% | 15.5% | 3.9% | 15.5% | 75% | 105% |
+| 1 | CI | 31.4% | 34.9% | -8.4% | 64.4% | 75% | 208% |
+| 2 | CF | 30.7% | 33.0% | 7.0% | 49.7% | 75% | 153% |
+| 3 | ARE | 29.1% | 31.4% | 22.3% | 31.4% | 100% | 292% |
+| 4 | FOX | 28.0% | 29.9% | 13.6% | 38.6% | 100% | 120% |
+| 5 | VICI | 26.6% | 30.6% | 14.7% | 30.6% | 100% | 279% |
+| 6 | UHS | 24.3% | 26.2% | 8.9% | 36.0% | 75% | 82% |
+| 7 | APA | 24.3% | 24.9% | 2.5% | 44.9% | 75% | 137% |
+| 8 | HPQ | 20.6% | 22.0% | 7.1% | 31.1% | 75% | 51% |
+| 9 | CPT | 20.2% | 23.5% | 10.6% | 23.5% | 75% | 187% |
+| 10 | EOG | 20.2% | 20.1% | 2.4% | 37.9% | 75% | 75% |
+| 11 | BXP | 18.4% | 20.8% | 11.3% | 20.8% | 75% | 158% |
+| 12 | CMCSA | 17.3% | 18.5% | 9.8% | 22.5% | 75% | 60% |
+| 13 | DECK | 16.1% | 17.2% | 5.6% | 24.4% | 75% | 28% |
+| 14 | HUM | 15.6% | 16.0% | 7.2% | 23.2% | 75% | 42% |
+| 15 | ADBE | 15.5% | 16.5% | 6.3% | 22.6% | 75% | 18% |
+| 16 | UDR | 14.8% | 18.2% | 4.6% | 18.2% | 75% | 131% |
+| 17 | VMRK | 14.6% | 16.3% | 5.3% | 20.6% | 75% | 113% |
+| 18 | FISV | 13.4% | 24.5% | -43.1% | 47.7% | 75% | 87% |
+| 19 | ELV | 13.0% | 12.4% | 9.1% | 18.2% | 75% | 26% |
+| 20 | KDP | 13.0% | 15.2% | -7.9% | 29.5% | 75% | 45% |
 
 ## Week-over-week
 
-Previous run: 2026-11-20
+Previous run: 2026-11-27
 
-- Entered Robust Top: none
-- Exited Robust Top: none
-- Entered Upside Top: ELV, INTU, KDP
-- Exited Upside Top: CHTR, CTSH, LDOS
+- Entered Robust Top: HPQ
+- Exited Robust Top: CTSH
+- Entered Upside Top: FISV, HPQ
+- Exited Upside Top: INTU, INVH
 
 Largest robust-rank moves:
 
-- HPQ: 23 → 318 (-295)
-- HD: 131 → 80 (+51)
-- ADSK: 190 → 216 (-26)
-- QCOM: 151 → 172 (-21)
-- SWKS: 143 → 160 (-17)
+- HPQ: 318 → 8 (+310)
+- FFIV: 95 → 135 (-40)
+- BIIB: 104 → 132 (-28)
+- CSCO: 113 → 139 (-26)
+- KR: 281 → 256 (+25)
 
 ## Scenarios for Ranked Names (Bear / Base / Bull)
 
 | Ticker | Scenario | P | Growth y1 | Margin | Terminal ROIC | Value/share | IRR 5y | Return 5y |
 |---|---|---|---|---|---|---|---|---|
-| FOX | bear | 25% | -1.0% | 19.8% | 7.5% | 76.46 | 14.6% | 80% |
-| FOX | base | 50% | 4.4% | 22.2% | 47.7% | 133.04 | 30.9% | 253% |
-| FOX | bull | 25% | 8.6% | 24.1% | 50.3% | 177.86 | 39.6% | 382% |
-| CF | bear | 25% | -6.3% | 22.8% | 7.1% | 120.59 | 7.4% | 36% |
-| CF | base | 50% | 10.9% | 31.1% | 18.7% | 309.66 | 33.5% | 303% |
-| CF | bull | 25% | 24.6% | 38.4% | 20.1% | 574.88 | 50.4% | 648% |
-| UHS | bear | 25% | 1.9% | 8.8% | 8.3% | 167.48 | 6.7% | 33% |
-| UHS | base | 50% | 7.1% | 10.7% | 16.7% | 321.21 | 23.6% | 176% |
-| UHS | bull | 25% | 11.3% | 12.1% | 18.9% | 459.29 | 33.3% | 301% |
-| HUM | bear | 25% | 14.7% | 2.6% | 8.3% | 416.12 | 8.6% | 51% |
-| HUM | base | 50% | 19.3% | 3.7% | 8.3% | 616.00 | 17.6% | 125% |
-| HUM | bull | 25% | 23.0% | 4.8% | 8.3% | 834.60 | 24.9% | 206% |
-| CMCSA | bear | 25% | -6.9% | 15.0% | 6.7% | 25.27 | 7.6% | 37% |
-| CMCSA | base | 50% | 0.3% | 18.4% | 6.7% | 37.74 | 16.3% | 108% |
-| CMCSA | bull | 25% | 6.2% | 20.7% | 6.7% | 49.06 | 20.6% | 176% |
-| ELV | bear | 25% | 0.4% | 4.9% | 7.6% | 421.61 | 9.0% | 50% |
-| ELV | base | 50% | 6.2% | 5.9% | 7.6% | 493.99 | 12.3% | 81% |
-| ELV | bull | 25% | 10.9% | 6.6% | 7.6% | 638.53 | 18.1% | 134% |
-| APA | bear | 25% | -9.5% | 21.3% | 6.9% | 40.36 | 2.3% | 10% |
-| APA | base | 50% | 14.0% | 31.8% | 8.5% | 109.14 | 24.8% | 208% |
-| APA | bull | 25% | 32.8% | 40.8% | 8.9% | 240.92 | 44.9% | 578% |
-| ADBE | bear | 25% | 9.1% | 29.7% | 11.4% | 179.12 | 4.7% | 22% |
-| ADBE | base | 50% | 13.6% | 33.6% | 58.7% | 260.09 | 14.7% | 91% |
-| ADBE | bull | 25% | 17.1% | 36.9% | 59.8% | 322.14 | 20.8% | 144% |
-| EOG | bear | 25% | -0.9% | 20.2% | 7.2% | 123.70 | 2.8% | 13% |
-| EOG | base | 50% | 21.2% | 29.6% | 8.2% | 267.48 | 20.7% | 162% |
-| EOG | bull | 25% | 38.9% | 38.1% | 8.3% | 549.82 | 38.6% | 434% |
-| DECK | bear | 25% | 7.5% | 15.9% | 10.2% | 68.06 | 3.8% | 17% |
-| DECK | base | 50% | 12.3% | 18.9% | 57.8% | 103.31 | 15.0% | 94% |
-| DECK | bull | 25% | 16.2% | 21.4% | 60.0% | 132.68 | 22.1% | 158% |
-| CTSH | bear | 25% | -0.4% | 12.9% | 8.8% | 53.29 | 4.5% | 21% |
-| CTSH | base | 50% | 4.4% | 15.0% | 12.4% | 72.75 | 12.7% | 78% |
-| CTSH | bull | 25% | 8.2% | 16.5% | 13.0% | 90.08 | 18.4% | 127% |
-| INTU | bear | 25% | 10.9% | 22.6% | 9.1% | 205.77 | 2.8% | 14% |
-| INTU | base | 50% | 15.9% | 26.1% | 23.9% | 333.02 | 14.7% | 96% |
-| INTU | bull | 25% | 19.9% | 29.1% | 24.4% | 430.44 | 21.4% | 159% |
-| OMC | bear | 25% | 18.8% | 12.9% | 7.4% | 114.86 | 4.2% | 24% |
-| OMC | base | 50% | 25.0% | 14.6% | 7.4% | 167.08 | 11.8% | 79% |
-| OMC | bull | 25% | 30.0% | 15.9% | 7.4% | 213.77 | 17.1% | 129% |
+| FOX | bear | 25% | -1.0% | 19.8% | 7.4% | 77.19 | 13.6% | 74% |
+| FOX | base | 50% | 4.4% | 22.2% | 47.7% | 134.80 | 29.9% | 242% |
+| FOX | bull | 25% | 8.6% | 24.1% | 50.3% | 180.45 | 38.6% | 368% |
+| UHS | bear | 25% | 1.9% | 8.8% | 8.3% | 169.01 | 8.9% | 45% |
+| UHS | base | 50% | 7.1% | 10.7% | 16.7% | 324.48 | 26.2% | 203% |
+| UHS | bull | 25% | 11.3% | 12.1% | 18.9% | 464.12 | 36.0% | 341% |
+| CF | bear | 25% | -6.3% | 22.8% | 7.1% | 119.41 | 7.0% | 34% |
+| CF | base | 50% | 10.9% | 31.1% | 18.7% | 304.74 | 33.0% | 294% |
+| CF | bull | 25% | 24.6% | 38.4% | 20.1% | 564.19 | 49.7% | 631% |
+| HPQ | bear | 25% | -1.5% | 5.6% | 9.8% | 27.61 | 7.1% | 34% |
+| HPQ | base | 50% | 4.4% | 6.6% | 48.9% | 47.50 | 22.0% | 152% |
+| HPQ | bull | 25% | 9.1% | 7.4% | 50.6% | 65.17 | 31.1% | 254% |
+| CMCSA | bear | 25% | -6.9% | 15.0% | 6.6% | 26.08 | 9.8% | 49% |
+| CMCSA | base | 50% | 0.3% | 18.4% | 6.6% | 39.01 | 18.5% | 127% |
+| CMCSA | bull | 25% | 6.1% | 20.7% | 6.6% | 50.60 | 22.5% | 200% |
+| ADBE | bear | 25% | 9.1% | 29.7% | 11.5% | 177.62 | 6.3% | 30% |
+| ADBE | base | 50% | 13.6% | 33.6% | 58.7% | 257.36 | 16.5% | 105% |
+| ADBE | bull | 25% | 17.1% | 36.9% | 59.8% | 318.52 | 22.6% | 161% |
+| HUM | bear | 25% | 14.7% | 2.6% | 8.4% | 411.86 | 7.2% | 41% |
+| HUM | base | 50% | 19.3% | 3.7% | 8.4% | 608.89 | 16.0% | 111% |
+| HUM | bull | 25% | 23.0% | 4.8% | 8.4% | 824.43 | 23.2% | 186% |
+| ELV | bear | 25% | 0.4% | 4.9% | 7.6% | 417.40 | 9.1% | 50% |
+| ELV | base | 50% | 6.2% | 5.9% | 7.6% | 489.46 | 12.4% | 82% |
+| ELV | bull | 25% | 10.9% | 6.6% | 7.6% | 632.70 | 18.2% | 135% |
+| DECK | bear | 25% | 7.5% | 15.9% | 10.3% | 67.74 | 5.6% | 27% |
+| DECK | base | 50% | 12.3% | 18.9% | 57.8% | 102.66 | 17.2% | 110% |
+| DECK | bull | 25% | 16.2% | 21.4% | 60.0% | 131.77 | 24.4% | 179% |
+| APA | bear | 25% | -9.5% | 21.3% | 7.0% | 39.89 | 2.5% | 11% |
+| APA | base | 50% | 13.9% | 31.8% | 8.5% | 107.32 | 24.9% | 208% |
+| APA | bull | 25% | 32.7% | 40.8% | 8.9% | 236.31 | 44.9% | 578% |
+| EOG | bear | 25% | -0.9% | 20.2% | 7.3% | 122.36 | 2.4% | 11% |
+| EOG | base | 50% | 21.2% | 29.6% | 8.2% | 262.50 | 20.1% | 156% |
+| EOG | bull | 25% | 38.8% | 38.1% | 8.3% | 538.36 | 37.9% | 421% |
+| INTU | bear | 25% | 10.9% | 22.6% | 9.2% | 203.82 | 2.3% | 11% |
+| INTU | base | 50% | 15.9% | 26.1% | 23.9% | 328.89 | 14.0% | 90% |
+| INTU | bull | 25% | 19.9% | 29.1% | 24.4% | 424.68 | 20.7% | 151% |
+| OMC | bear | 25% | 18.8% | 12.9% | 7.5% | 112.82 | 3.6% | 21% |
+| OMC | base | 50% | 25.0% | 14.6% | 7.5% | 164.42 | 11.2% | 75% |
+| OMC | bull | 25% | 30.0% | 15.9% | 7.5% | 210.53 | 16.5% | 123% |
 
 ## Boundary Assumptions & Valuation Alerts
 
 - FOX — bounds: share_change_floor_hit;intrinsic_2x_price
-- VICI — bounds: specialist_model_v1
 - ARE — bounds: specialist_model_v1
-- CPT — bounds: specialist_model_v1
-- CF — bounds: share_change_floor_hit;intrinsic_2x_price
+- VICI — bounds: specialist_model_v1
 - UHS — bounds: share_change_floor_hit
+- CF — bounds: share_change_floor_hit;intrinsic_2x_price
+- CPT — bounds: specialist_model_v1
 - BXP — bounds: specialist_model_v1
-- HUM — bounds: forward_roic_floor_hit;reinvestment_cap_hit
 - CMCSA — bounds: forward_roic_floor_hit;share_change_floor_hit;reinvestment_cap_hit
-- ELV — bounds: forward_roic_floor_hit;reinvestment_cap_hit
-- UDR — bounds: specialist_model_v1
-- VMRK — bounds: specialist_model_v1
-- APA — bounds: reinvestment_cap_hit;intrinsic_2x_price
 - ADBE — bounds: share_change_floor_hit
-- EOG — bounds: reinvestment_cap_hit
+- HUM — bounds: forward_roic_floor_hit;reinvestment_cap_hit
+- ELV — bounds: forward_roic_floor_hit;reinvestment_cap_hit
 - DECK — bounds: forward_roic_cap_hit;share_change_floor_hit
+- UDR — bounds: specialist_model_v1
+- APA — bounds: reinvestment_cap_hit;intrinsic_2x_price
+- VMRK — bounds: specialist_model_v1
+- EOG — bounds: reinvestment_cap_hit
 - INVH — bounds: specialist_model_v1
 - OMC — bounds: base_growth_cap_hit;share_change_cap_hit;reinvestment_cap_hit
 
@@ -178,33 +179,29 @@ Largest robust-rank moves:
 
 | Ticker | Triggers | Wk drop | Drawdown | Status | Evidence needed |
 |---|---|---|---|---|---|
-| DELL | drawdown_from_high | - | - | awaiting_new_evidence | a post-event 10-Q/10-K or updated guidance reflecting the event |
 | NOW | drawdown_from_high | - | - | awaiting_new_evidence | a post-event 10-Q/10-K or updated guidance reflecting the event |
-| CIEN | drawdown_from_high | - | - | awaiting_new_evidence | a post-event 10-Q/10-K or updated guidance reflecting the event |
-| MU | drawdown_from_high | - | - | awaiting_new_evidence | a post-event 10-Q/10-K or updated guidance reflecting the event |
+| NVDA | drawdown_from_high | - | - | awaiting_new_evidence | a post-event 10-Q/10-K or updated guidance reflecting the event |
 | AMAT | drawdown_from_high | - | - | awaiting_new_evidence | a post-event 10-Q/10-K or updated guidance reflecting the event |
 | LRCX | drawdown_from_high | - | - | awaiting_new_evidence | a post-event 10-Q/10-K or updated guidance reflecting the event |
 | MRVL | drawdown_from_high | - | - | awaiting_new_evidence | a post-event 10-Q/10-K or updated guidance reflecting the event |
 | SNDK | drawdown_from_high | - | - | awaiting_new_evidence | a post-event 10-Q/10-K or updated guidance reflecting the event |
-| DDOG | drawdown_from_high | - | - | awaiting_new_evidence | a post-event 10-Q/10-K or updated guidance reflecting the event |
 | LITE | drawdown_from_high | - | - | awaiting_new_evidence | a post-event 10-Q/10-K or updated guidance reflecting the event |
 | TER | drawdown_from_high | - | - | awaiting_new_evidence | a post-event 10-Q/10-K or updated guidance reflecting the event |
-| FLEX | drawdown_from_high | - | - | awaiting_new_evidence | a post-event 10-Q/10-K or updated guidance reflecting the event |
 
 ## Key Risks and Failure Conditions
 
-- VICI: nan
 - ARE: nan
-- CPT: nan
+- VICI: nan
 - CF: cyclical_revenue
+- CPT: nan
 - BXP: nan
-- HUM: thin_interest_coverage, incremental_roic_below_wacc
 - CMCSA: thin_interest_coverage, incremental_roic_below_wacc
+- ADBE: heavy_sbc
+- HUM: thin_interest_coverage, incremental_roic_below_wacc
 - ELV: incremental_roic_below_wacc
 - UDR: nan
-- VMRK: nan
 - APA: cyclical_revenue, incremental_roic_below_wacc
-- ADBE: heavy_sbc
+- VMRK: nan
 - EOG: cyclical_revenue, incremental_roic_below_wacc
 - INVH: nan
 - INTU: heavy_sbc
@@ -223,13 +220,14 @@ Largest robust-rank moves:
 - SPGI S&P Global Inc. — financial_sector_model_not_supported
 - COF Capital One Financial Corporation — consumer_finance_model_not_supported
 - ICE Intercontinental Exchange, Inc. — financial_sector_model_not_supported
-- KKR KKR & Co. Inc. — asset_management_model_not_supported
 - MCO Moody's Corporation — financial_sector_model_not_supported
+- KKR KKR & Co. Inc. — asset_management_model_not_supported
 - APO Apollo Global Management, Inc. — asset_management_model_not_supported
 - MSCI MSCI Inc. — financial_sector_model_not_supported
 - ARES Ares Management Corporation — asset_management_model_not_supported
 - STT State Street Corporation — asset_management_model_not_supported
 - AMP Ameriprise Financial, Inc. — asset_management_model_not_supported
+- RKT Rocket Companies, Inc. — consumer_finance_model_not_supported
 - RJF Raymond James Financial, Inc. — asset_management_model_not_supported
 - GPN Global Payments Inc. — consumer_finance_model_not_supported
 - SYF Synchrony Financial — consumer_finance_model_not_supported
@@ -243,30 +241,25 @@ Largest robust-rank moves:
 - PYPL PayPal Holdings, Inc. — consumer_finance_model_not_supported
 - NTRS Northern Trust Corporation — asset_management_model_not_supported
 - COIN Coinbase Global, Inc. — financial_sector_model_not_supported
+- ALNY Alnylam Pharmaceuticals, Inc. — preprofit_biotech_not_supported
 - PFG Principal Financial Group, Inc. — asset_management_model_not_supported
 - TROW T. Rowe Price Group, Inc. — asset_management_model_not_supported
-- ALNY Alnylam Pharmaceuticals, Inc. — preprofit_biotech_not_supported
 - SBAC SBA Communications Corporation — specialist_missing_book_or_price
-- DELL Dell Technologies Inc. — material_event_requires_reunderwriting
 - NOW ServiceNow, Inc. — material_event_requires_reunderwriting
-- CIEN Ciena Corporation — material_event_requires_reunderwriting
-- MU Micron Technology, Inc. — material_event_requires_reunderwriting
+- NVDA NVIDIA Corporation — material_event_requires_reunderwriting
 - AMAT Applied Materials, Inc. — material_event_requires_reunderwriting
 - LRCX Lam Research Corporation — material_event_requires_reunderwriting
 - MRVL Marvell Technology, Inc. — material_event_requires_reunderwriting
 - SNDK Sandisk Corporation — material_event_requires_reunderwriting
-- DDOG Datadog, Inc. — material_event_requires_reunderwriting
 - LITE Lumentum Holdings Inc. — material_event_requires_reunderwriting
 - TER Teradyne, Inc. — material_event_requires_reunderwriting
-- FLEX Flex Ltd. — material_event_requires_reunderwriting
 - CCL Carnival Corporation & plc — insufficient_model_confidence
-- NRG NRG Energy, Inc. — insufficient_model_confidence
 - TSLA Tesla, Inc. — insufficient_model_confidence
 - LHX L3Harris Technologies, Inc. — invalid_valuation_output
 - IFF International Flavors & Fragrances Inc. — irr_below_solver_bound
+- FTNT Fortinet, Inc. — roic_not_meaningful:meaningless_capital
 - BKNG Booking Holdings Inc. — roic_not_meaningful:meaningless_capital
 - ABNB Airbnb, Inc. — roic_not_meaningful:meaningless_capital
-- FTNT Fortinet, Inc. — roic_not_meaningful:meaningless_capital
 - VRSN VeriSign, Inc. — roic_not_meaningful:meaningless_capital
 - XOM Exxonmobil Holdings Corporation — insufficient_post_valuation_model_confidence
 - CVX Chevron Corporation — insufficient_post_valuation_model_confidence
@@ -279,7 +272,7 @@ Largest robust-rank moves:
 - XYZ Block, Inc. — insufficient_post_valuation_model_confidence
 - IR Ingersoll Rand Inc. — insufficient_post_valuation_model_confidence
 - MOS The Mosaic Company — insufficient_post_valuation_model_confidence
-- NVDA NVIDIA Corporation — insufficient_post_valuation_model_confidence
+- MU Micron Technology, Inc. — insufficient_post_valuation_model_confidence
 - AMD Advanced Micro Devices, Inc. — insufficient_post_valuation_model_confidence
 - APP AppLovin Corporation — insufficient_post_valuation_model_confidence
 - STLD Steel Dynamics, Inc. — insufficient_post_valuation_model_confidence
