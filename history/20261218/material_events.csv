@@ -1,0 +1,6 @@
+ticker,event_date,source,event_type,detail,revaluation_status
+LRCX,2026-12-18,price_shock,drawdown_from_high,-43%,requires_reunderwriting
+NOW,2026-12-18,price_shock,drawdown_from_high,-50%,requires_reunderwriting
+NVDA,2026-12-18,price_shock,drawdown_from_high,-41%,requires_reunderwriting
+TER,2026-12-18,price_shock,drawdown_from_high,-45%,requires_reunderwriting
+TWLO,2026-12-18,price_shock,drawdown_from_high,-43%,requires_reunderwriting
